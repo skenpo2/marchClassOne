@@ -1,6 +1,3 @@
-const name = 'Micheal'; // string
-const age = 30; // number
-const isMale = false; // boolean
 const foods = ['rice', 'beans', 'yam', 1, 30, true]; //array
 
 let user = {
